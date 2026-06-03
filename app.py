@@ -9,8 +9,8 @@ app = Flask(__name__)
 # If not found, fallback to localhost for local testing
 DB_HOST = os.getenv('DB_HOST', 'localhost')
 DB_USER = os.getenv('DB_USER', 'root')
-DB_PASS = os.getenv('DB_PASS', 'root')
-DB_NAME = os.getenv('DB_NAME', 'driveguard_db')
+DB_PASS = os.getenv('DB_PASS', '')
+DB_NAME = os.getenv('DB_NAME', 'defaultdb')
 DB_PORT = int(os.getenv('DB_PORT', 3306))
 
 def get_db_connection():
