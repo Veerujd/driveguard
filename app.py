@@ -7,11 +7,11 @@ app = Flask(__name__)
 
 # Fetch MySQL credentials from environment variables (useful for Render deployment)
 # If not found, fallback to localhost for local testing
-DB_HOST = os.getenv('DB_HOST', 'localhost')
-DB_USER = os.getenv('DB_USER', 'root')
-DB_PASS = os.getenv('DB_PASS', '')
+DB_HOST = os.getenv('DB_HOST', 'mysql-2f6c0ce9-veerugouda2002-69a6.l.aivencloud.com')
+DB_USER = os.getenv('DB_USER', 'avnadmin')
+DB_PASS = os.getenv('DB_PASS', 'AVNS_7OZfWGFLhLQCouPUH8x')
 DB_NAME = os.getenv('DB_NAME', 'defaultdb')
-DB_PORT = int(os.getenv('DB_PORT', 3306))
+DB_PORT = int(os.getenv('DB_PORT', 16142))
 
 def get_db_connection():
     # Aiven requires SSL. Check if ca.pem exists in the backend folder.
