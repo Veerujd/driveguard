@@ -1,0 +1,19 @@
+name: local_telephony
+description: A local plugin for native telephony access (silence call, reject call, send SMS, phone state).
+version: 0.0.1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.local_telephony
+        pluginClass: LocalTelephonyPlugin
